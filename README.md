@@ -6,11 +6,11 @@
 
 [![下载（Gitee 主源）](https://img.shields.io/badge/下载-Gitee_主源-red)](https://gitee.com/firswof/prism-filter-bin/releases)
 [![下载（GitHub 镜像源）](https://img.shields.io/badge/下载-GitHub_镜像源-blue)](https://github.com/firswof/PrismFilter-bin/releases)
-[![版本](https://img.shields.io/badge/当前版本-v0.3.1-green)](https://gitee.com/firswof/prism-filter-bin/releases)
-[![平台](https://img.shields.io/badge/平台-Windows_10/11_x64-lightgrey)](https://gitee.com/firswof/prism-filter-bin/releases)
-[![形态](https://img.shields.io/badge/形态-绿色单文件·免安装-orange)](https://github.com/firswof/PrismFilter-bin/releases)
+[![版本](https://img.shields.io/badge/版本-以_Releases_最新版为准-green)](https://gitee.com/firswof/prism-filter-bin/releases/latest)
+[![平台](https://img.shields.io/badge/平台-Windows_7/10/11_x64-lightgrey)](https://gitee.com/firswof/prism-filter-bin/releases)
+[![形态](https://img.shields.io/badge/形态-绿色单文件·免安装-orange)](https://gitee.com/firswof/prism-filter-bin/releases/latest)
 
-### ⭐ 本仓库已停止更新 —— 请前往新版程序主页下载最新版
+### ⭐ 本仓库已停止更新 —— [立即前往新版发布页下载最新版](https://gitee.com/firswof/prism-filter-bin/releases)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 > **从 FCTOOL 到 PrismFilter 升级了什么**：命令行工具 → 图形界面工作台；
 > 全空间 C(33,6)=1,107,568 注组合过滤、多线程并行、秒级完成；
-> 20 项特征约束 + 6 位逐位约束 + 号码集合/命中分组；Lua 脚本编辑器（语法高亮/中文报错/骨架生成）；
+> 20 项特征约束 + 6 位逐位约束 + 号码集合（命中/互斥列表）+ 命中分组容差；Lua 脚本编辑器（语法高亮/中文报错/骨架生成）；
 > 历史开奖数据在线更新、走势图、遗漏统计、指标折线、命中回验、随机选号；
 > 方案文件 AES-256-CBC 加密容器；绿色单文件免安装。
 
@@ -37,7 +37,7 @@
 | **使用说明与产品主页** | [主源 README（产品说明页）](https://gitee.com/firswof/prism-filter-bin#readme) | 功能详情 / 免费 vs 授权 / 合规声明 / 帮助与交流 |
 
 **免费开放**：方案编辑、历史数据、走势图、随机选号等全部配置与浏览功能；
-**需要授权**：全空间执行计算、Lua 脚本钩子、约束预设（程序内「帮助 → 授权与购买」自助完成）。
+**需要授权**：全空间执行计算、Lua 脚本钩子、约束预设；命中回验依赖计算结果，随计算一同开放（程序内「帮助 → 授权与购买」自助完成）。
 
 ## 🖼️ 新版界面一览（部分）
 
@@ -56,6 +56,13 @@
 ## 🔍 功能速查（关键词索引）
 
 - **双色球过滤 / 号码过滤 / 组合过滤**：和值、跨度、奇偶比、AC 值、连号、三分区、最大同尾、尾数熵、012 路、邻差步长——20 项整体特征 + 6 位逐位独立约束，双端滑条所见即所得；
+- **号码集合 / 围红 / 杀号 / 互斥条目**：命中列表与互斥列表逐条管理——
+  每条 = 组号 + 号码集合 + 命中数窗口 + 启停开关 + 备注，批量导入导出 JSON、
+  重复号码集合自动高亮、不可满足窗口即时标红提示；
+- **命中分组 / 分组容差**：同组号的条目可设组级容差——不要求条条满足，
+  组内达标条数落在 [下限, 上限] 即可通过；分组行可预设默认，停用条目/分组不参与；
+- **蓝球独立过滤**：蓝球页独立约束——点选集合、奇偶 / 大小 / 质数 / 尾数 / 除 3 余数 /
+  区间 / 上期重号 / 邻号，红蓝双链路独立或组合过滤；
 - **Lua 脚本过滤**：`red_check(red, feat)` 单入口，28 个实时计算字段，支持按历史数据自动生成过滤脚本、冷热号（遗漏口径）分桶过滤；
 - **命中回验 / 历史回测**：注单 × 历史开奖逐期奖级统计、单期最高、随机理论期望与倍率，导出 CSV / HTML 报告；
 - **历史数据管理**：开奖数据一键在线更新（本地缓存加速）、走势图、遗漏统计、21 项指标折线、统计回流反推约束范围；
